@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "@actions/core": "^1.10.1",
-    "axios": "^1.7.7",
+    "axios": "^1.16.0",
     "glob": "^12.0.0",
     "ts-custom-error": "^3.3.1"
   },
@@ -32,8 +32,8 @@
     "dotenv": "^16.4.5",
     "esbuild": "^0.28.0",
     "eslint": "^8.57.1",
-    "@typescript-eslint/eslint-plugin": "^6.21.0",
-    "@typescript-eslint/parser": "^6.21.0",
+    "@typescript-eslint/eslint-plugin": "^8.59.2",
+    "@typescript-eslint/parser": "^8.59.2",
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-prettier": "^5.2.1",
     "eslint-plugin-unicorn": "^51.0.1",
