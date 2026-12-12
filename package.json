@@ -20,27 +20,28 @@
     "lint": "eslint --fix src"
   },
   "dependencies": {
-    "@actions/core": "^1.10.1",
-    "axios": "^1.16.0",
-    "glob": "^12.0.0",
+    "@actions/core": "^2.0.3",
+    "axios": "^1.22.0",
+    "glob": "^14.0.9",
     "ts-custom-error": "^3.3.1"
   },
   "devDependencies": {
     "@types/node": "^20.16.9",
     "@types/tmp": "^0.2.6",
-    "axios-mock-adapter": "^2.0.0",
-    "dotenv": "^16.4.5",
-    "esbuild": "^0.28.0",
-    "eslint": "^8.57.1",
     "@typescript-eslint/eslint-plugin": "^8.59.2",
     "@typescript-eslint/parser": "^8.59.2",
+    "axios-mock-adapter": "^2.0.0",
+    "dotenv": "^16.4.5",
+    "esbuild": "^0.28.2",
+    "eslint": "^8.57.1",
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-prettier": "^5.2.1",
     "eslint-plugin-unicorn": "^51.0.1",
     "prettier": "^3.3.3",
-    "tmp": "^0.2.3",
+    "tmp": "^0.2.7",
     "typescript": "^5.5.4",
+    "vite": "^6.4.6",
     "vite-tsconfig-paths": "^5.0.1",
-    "vitest": "^4.1.5"
+    "vitest": "^4.1.12"
   }
 }
